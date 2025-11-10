@@ -1,0 +1,15 @@
+
+.form{
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  margin-left: 20px;
+}
+
+li button {
+  background-color: unset;
+  border: unset;
+  text-decoration: underline;
+  color:  blue;
+  cursor: pointer;
+}
